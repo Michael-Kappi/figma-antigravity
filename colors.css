@@ -1,0 +1,85 @@
+/**
+ * MCP Apps for Claude - Color System
+ * Extracted from Figma design
+ * https://www.figma.com/design/EIb1VM20rgXi3JboJUUdG7/MCP-Apps-for-Claude
+ */
+
+:root {
+  /* Background / Surface Colors */
+  --color-background-primary-light: rgb(255, 255, 255);
+  --color-background-primary-dark: rgb(48, 48, 46);
+
+  --color-background-secondary-light: rgb(245, 244, 237);
+  --color-background-secondary-dark: rgb(38, 38, 36);
+
+  --color-background-tertiary-light: rgb(250, 249, 245);
+  --color-background-tertiary-dark: rgb(20, 20, 19);
+
+  --color-background-inverse-light: rgb(20, 20, 19);
+  --color-background-inverse-dark: rgb(250, 249, 245);
+
+  --color-background-ghost-light: rgba(255, 255, 255, 0);
+  --color-background-ghost-dark: rgba(48, 48, 46, 0);
+
+  /* Background / Accent Colors */
+  --color-background-info-light: rgb(214, 228, 246);
+  --color-background-info-dark: rgb(37, 62, 95);
+
+  --color-background-danger-light: rgb(224, 67, 67);
+  --color-background-danger-dark: rgb(221, 83, 83);
+
+  --color-background-success-light: rgb(233, 241, 220);
+  --color-background-success-dark: rgb(27, 70, 20);
+
+  /* Text / Surface Colors */
+  --color-text-primary-light: rgb(20, 20, 19);
+  --color-text-primary-dark: rgb(250, 249, 245);
+}
+
+/* Light mode (default) */
+:root,
+[data-theme="light"] {
+  --color-background-primary: var(--color-background-primary-light);
+  --color-background-secondary: var(--color-background-secondary-light);
+  --color-background-tertiary: var(--color-background-tertiary-light);
+  --color-background-inverse: var(--color-background-inverse-light);
+  --color-background-ghost: var(--color-background-ghost-light);
+
+  --color-background-info: var(--color-background-info-light);
+  --color-background-danger: var(--color-background-danger-light);
+  --color-background-success: var(--color-background-success-light);
+
+  --color-text-primary: var(--color-text-primary-light);
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background-primary: var(--color-background-primary-dark);
+    --color-background-secondary: var(--color-background-secondary-dark);
+    --color-background-tertiary: var(--color-background-tertiary-dark);
+    --color-background-inverse: var(--color-background-inverse-dark);
+    --color-background-ghost: var(--color-background-ghost-dark);
+
+    --color-background-info: var(--color-background-info-dark);
+    --color-background-danger: var(--color-background-danger-dark);
+    --color-background-success: var(--color-background-success-dark);
+
+    --color-text-primary: var(--color-text-primary-dark);
+  }
+}
+
+/* Manual dark mode override */
+[data-theme="dark"] {
+  --color-background-primary: var(--color-background-primary-dark);
+  --color-background-secondary: var(--color-background-secondary-dark);
+  --color-background-tertiary: var(--color-background-tertiary-dark);
+  --color-background-inverse: var(--color-background-inverse-dark);
+  --color-background-ghost: var(--color-background-ghost-dark);
+
+  --color-background-info: var(--color-background-info-dark);
+  --color-background-danger: var(--color-background-danger-dark);
+  --color-background-success: var(--color-background-success-dark);
+
+  --color-text-primary: var(--color-text-primary-dark);
+}
